@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --background-color: #ECECEC;
+    --text-color: #1A1A1A;
+    --heading-font: 'Poppins';
+    --body-font: 'Inter';
+}
+
+html {
+    overflow-x: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    margin: 2rem 10rem;
+    font-family: var(--heading-font);
+    scroll-behavior: smooth;
+    overflow: hidden;
+    width: 100%;
+}
+
+.smooth-scroll-wrapper {
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.content {
+    width: 80%;
+    margin: 2rem auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 1rem;
+}
+
+.navbar .logo {
+    font-size: 1rem;
+    font-family: var(--heading-font);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.navbar .nav-list {
+    display: flex;
+    list-style-type: none;
+    gap: 3rem;
+}
+
+.navbar .nav-list li a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.navbar .nav-list li a:hover {
+    text-decoration: underline;
+}
+
+.navbar .toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.navbar .toggle img {
+    width: 18px;
+}
+
+.hero-text {
+    display: flex;
+    align-items: flex-end;
+    height: fit-content;
+    margin: 6rem 0;
+    width: 100%;
+}
+
+.hero-text .h-one {
+    font-size: 13rem;
+    margin-bottom: -1.6rem;
+    font-family: Poppins;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.helper-text {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 256px;
+    margin: 5rem 0;
+}
+
+.helper-text .helper-text-left {
+    font-size: 1.5rem;
+    flex: 1;
+    font-weight: 400;
+    font-family: var(--body-font);
+}
+
+p.button {
+    cursor: pointer;
+    width: fit-content;
+    font-size: 1rem;
+    margin-top: 24px;
+    padding: 12px 30px;
+    background-color: #1A1A1A;
+    border-radius: 50px;
+    color: var(--background-color);
+    transition: 0.2s ease;
+}
+
+p.button:hover {
+    filter: drop-shadow(black 2px 2px 2px);
+    transform: translateY(-3px);
+}
+
+.helper-text .contacts-right ul {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.helper-text .contacts-right p {
+    opacity: 0.6;
+}
+
+.capabilities p {
+    font-size: 3rem;
+}
+
+.capabilities .cards {
+    columns: 3;
+    margin: 3rem 0;
+    column-gap: 100px;
+}
+
+.capabilities .cards p{
+    font-size: 1rem;
+}
+
+.capabilities .cards .card-1 {
+    border-left: 0.8px solid grey;
+    padding: 12px;
+}
+
+.capabilities .cards .card-2 {
+    border-left: 0.8px solid grey;
+    padding: 12px;
+}
+
+.capabilities .cards .card-3 {
+    border-left: 0.8px solid grey;
+    padding: 12px;
+}
+
+.works {
+    font-family: 'Inter';
+    margin: 6rem 0;
+}
+
+.works-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.works-list .works-one,
+.works-list .works-two,
+.works-list .works-three,
+.works-list .works-four {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 24px 0;
+}
+
+.see-more {
+    margin: 8rem 0;
+}
+
+.process-align {
+    display: flex;
+    justify-content: space-between;
+}
+
+.process-align p {
+    max-width: 600px;
+}
+
+.process-steps {
+    font-size: 1.5rem;
+}
+
+.end-note {
+    margin: 6rem 0;
+    font-size: 4rem;
+    max-width: 80%;
+}
+
+footer {
+    border-top: 0.8px solid grey;
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width: 1200px) {
+    body {
+        margin: 1rem 6rem;
+    }
+    p {
+        font-size: 14px;
+    }
+    p.button {
+        font-size: 12px;
+    }
+    .hero-text .h-one {
+        font-size: 5rem;
+    }
+    .process-align {
+        display: flex;
+        flex-direction: column;
+    }
+    .capabilities p {
+        font-size: 3rem;
+    }
+    .capabilities .cards {
+        columns: 3;
+        margin: 2rem 0;
+        column-gap: 50px;
+        display: flex;
+    }
+    .capabilities .cards p{
+        font-size: 0.8rem;
+    }
+}
